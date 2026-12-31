@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fpdf2
-  version: "2.9.0"
+  version: "2.9.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fpdf2-${{ version }}.tar.gz
-  sha256: af2e7e06a5a2f9e32e24b146b56f58166142dfff45f55370ab03bfac9c8e3e21
+  sha256: 521463ac65c703e08c62b9b0aed784ed9dc0031ccbcacdc761cbbb32174253e7
 
 build:
   number: 0
